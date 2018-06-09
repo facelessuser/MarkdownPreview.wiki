@@ -3,4 +3,4 @@ Feel free to add any useful information regarding the **development and usage** 
 
 # Table of Content
 
-* MathJaX Configuration
+* [MathJaX Configuration](https://github.com/facelessuser/MarkdownPreview/wiki/MathJax-Configuration).

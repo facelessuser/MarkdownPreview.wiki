@@ -8,7 +8,7 @@ TBC
 ```
 {
 	"js": [
-        "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js",
         "res://MarkdownPreview/js/math_config.js"
     ],
 

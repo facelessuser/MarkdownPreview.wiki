@@ -7,7 +7,8 @@
 
 ## StyleSheets
 
-GitLab uses ReactJS in front-end. MarkdownPreview uses a stylesheet based on rendered ReactJS stylesheets. You can find such stylesheet using developer tools of your browser while viewing some _.md_ file on [GitLab][gitlab].
+GitLab uses ReactJS in front-end. MarkdownPreview uses a stylesheet based on rendered ReactJS stylesheets. You can find such stylesheet using developer tools of your browser (e.g. Developers' Tools -> Resources in Safari, Sources in Chrome, and Style Editor in Firefox) while viewing some _.md_ file on [GitLab][gitlab].
+<img width="900" alt="image" src="https://user-images.githubusercontent.com/24562441/42735293-a21eecf6-8866-11e8-8634-9c855502d0bf.png">
 
 Some changes are necessary to make it compatible with output of API an proper for use at MarkdownPreview:
 
@@ -28,7 +29,6 @@ pre.js-render-math {
 }
 ```
 * change all relative URLs to absolute ones starting with _https://assets.gitlab-static.net/assets_
-* change some of `code` selectors to `:not(pre) > code` ones to avoid disturbance for line-width math expressions
 * change `.wik`, `.file-holder`, and `.file-holder .file-content` selectors to `.markdown-body` selectors
 
 Please use a diff tool, check everything and take a look at history of _css/gitlab.css_ before changing anything.

@@ -3,7 +3,10 @@ Feel free to add any useful information regarding the **development and usage** 
 
 # Table of Content
 
-* [MathJaX Configuration](https://github.com/facelessuser/MarkdownPreview/wiki/MathJax-Configuration).
+* [MathJaX Configuration][2]
+* [GitLab Online Compiler][3]
 
 
    [1]: https://github.com/facelessuser/MarkdownPreview
+   [2]: https://github.com/facelessuser/MarkdownPreview/wiki/MathJax-Configuration
+   [3]: https://github.com/facelessuser/MarkdownPreview/wiki/GitLab-Online-Compiler

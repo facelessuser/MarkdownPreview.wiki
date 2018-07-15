@@ -1,0 +1,54 @@
+[GitLab][gitlab]'s markdown compiler has some special features. You can read more about GitLab Flavored Markdown (GFM) at [GitLabs's docs][docs] or at [GitLab's repository][repo].
+
+### Other Useful Links
+
+* [Personal access tokens][auth]
+* [Markdown API][api]
+
+## StyleSheets
+
+GitLab uses ReactJS in front-end. MarkdownPreview uses a stylesheet based on rendered ReactJS stylesheets. You can find such stylesheet using developer tools of your browser while viewing some _.md_ file on [GitLab][gitlab].
+
+Some changes are necessary to make it compatible with output of API an proper for use at MarkdownPreview:
+
+* add high-level css tweaks:
+```css
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 980px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+pre.js-render-math {
+    text-align: center;
+}
+```
+* change all relative URLs to absolute ones starting with _https://assets.gitlab-static.net/assets_
+* change some of `code` selectors to `:not(pre) > code` ones to avoid disturbance for line-width math expressions
+* change `.wik`, `.file-holder`, and `.file-holder .file-content` selectors to `.markdown-body` selectors
+
+Please use a diff tool, check everything and take a look at history of _css/gitlab.css_ before changing anything.
+
+## JavaScripts
+
+GitLab uses JavaScript to beautify some parts of output which have `js-*` class. Syntax highlighting is done on tags with `js-syntax-highlight` class. Math rendering using [KaTeX][katex] is done on tags with `js-render_math` class. [Mermaid][mermaid] rendering is done on tags with `js-render-mermaid` class.
+
+In addition to external javascripts, MarkdownPreview uses a script based on [render_gfm][render_gfm], [syntax_highlight][syntax_highlight], [render_math][render_math], and [render_mermaid][render_mermaid] from GitLab's repository.  
+Those files are written using jQuery. To avoid adding another not so lightweight dependency, scripts converted to pure js. [This reference][youmightnotneedjquery] may be useful to convert jQuery to pure js.
+
+[gitlab]: https://gitlab.com
+[docs]: https://docs.gitlab.com/ee/user/markdown.html
+[repo]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md
+[auth]: https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html
+[api]: https://docs.gitlab.com/ee/api/markdown.html
+[render_gfm]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/behaviors/markdown/render_gfm.js
+[syntax_highlight]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/syntax_highlight.js
+[render_math]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/behaviors/markdown/render_math.js
+[render_mermaid]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/behaviors/markdown/render_mermaid.js
+[katex]: https://khan.github.io/KaTeX/
+[mermaid]: https://mermaidjs.github.io
+[youmightnotneedjquery]: http://youmightnotneedjquery.com

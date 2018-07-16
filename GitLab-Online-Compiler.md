@@ -24,8 +24,9 @@ body {
     margin-left: auto !important;
 }
 ```
-* change all relative URLs to absolute ones starting with _https://assets.gitlab-static.net/assets_
+* change all relative URLs to absolute ones starting with _https://assets.gitlab-static.net/assets/_
 * change `.wik`, `.file-holder`, `.file-holder .file-content`, and `.file-holder .file-content.wiki` selectors to `.markdown-body` selectors
+* add GitLab's License
 
 Please use a diff tool, check everything and take a look at history of _css/gitlab.css_ before changing anything.
 

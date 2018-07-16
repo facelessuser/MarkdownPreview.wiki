@@ -20,8 +20,8 @@ Some changes are necessary to make it compatible with output of API an proper fo
 
 body {
     width: 980px;
-    margin-right: auto !important;;
-    margin-left: auto !important;;
+    margin-right: auto !important;
+    margin-left: auto !important;
 }
 ```
 * change all relative URLs to absolute ones starting with _https://assets.gitlab-static.net/assets_

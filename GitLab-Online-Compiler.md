@@ -37,6 +37,11 @@ GitLab uses JavaScript to beautify some parts of output which have `js-*` class.
 In addition to external javascripts, MarkdownPreview uses a script based on [render_gfm][render_gfm], [syntax_highlight][syntax_highlight], [render_math][render_math], and [render_mermaid][render_mermaid] from GitLab's repository.  
 Those files are written using jQuery. To avoid adding another not so lightweight dependency, scripts converted to pure js. [This reference][youmightnotneedjquery] may be useful to convert jQuery to pure js.
 
+> **Note**:
+> We don't use js codes of [lazy_loader][lazy_loader] for some reasons.
+> Image loading is done in main python classes.
+> See [#23][#23] for more details.
+
 ## Example Markdown
 
 ``````markdown
@@ -70,6 +75,7 @@ graph TD;
 
 ``````
 
+[#23]: https://github.com/facelessuser/MarkdownPreview/pull/23
 [gitlab]: https://gitlab.com
 [docs]: https://docs.gitlab.com/ee/user/markdown.html
 [repo]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md
@@ -79,6 +85,7 @@ graph TD;
 [syntax_highlight]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/syntax_highlight.js
 [render_math]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/behaviors/markdown/render_math.js
 [render_mermaid]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/behaviors/markdown/render_mermaid.js
+[lazy_loader]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/app/assets/javascripts/lazy_loader.js
 [katex]: https://khan.github.io/KaTeX/
 [mermaid]: https://mermaidjs.github.io
 [youmightnotneedjquery]: http://youmightnotneedjquery.com

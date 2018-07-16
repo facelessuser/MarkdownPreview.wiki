@@ -20,16 +20,12 @@ Some changes are necessary to make it compatible with output of API an proper fo
 
 body {
     width: 980px;
-    margin-right: auto;
-    margin-left: auto;
-}
-
-pre.js-render-math {
-    text-align: center;
+    margin-right: auto !important;;
+    margin-left: auto !important;;
 }
 ```
 * change all relative URLs to absolute ones starting with _https://assets.gitlab-static.net/assets_
-* change `.wik`, `.file-holder`, and `.file-holder .file-content` selectors to `.markdown-body` selectors
+* change `.wik`, `.file-holder`, `.file-holder .file-content`, and `.file-holder .file-content.wiki` selectors to `.markdown-body` selectors
 
 Please use a diff tool, check everything and take a look at history of _css/gitlab.css_ before changing anything.
 

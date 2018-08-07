@@ -1,0 +1,1 @@
+Markdown Preview supports the [CriticMarkup](http://criticmarkup.com/) extension of MarkDown.
